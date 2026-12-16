@@ -1,0 +1,1520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Urwah Alpial portfolio</title>
+    <meta name="description" content="Urwah Alpial is a UX/UI designer based in Dallas, Texas." />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://urwahalpial.github.io/portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Urwah Alpial, UX/UI designer" />
+    <meta property="og:description" content="Case studies, interface design, posters and illustration." />
+    <meta property="og:url" content="https://urwahalpial.github.io/portfolio/" />
+    <meta property="og:image" content="https://urwahalpial.github.io/portfolio/images/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="wrap" aria-label="Main">
+      <div class="in">
+        <a class="logo" href="#home">urwah.</a>
+        <div class="pill">
+          <a href="#home" data-nav="home">Home</a>
+          <div class="drop">
+            <button type="button" id="workBtn" data-nav="work" aria-expanded="false" aria-controls="workMenu">
+              Work<svg viewBox="0 0 20 20" aria-hidden="true">
+                <path
+                  d="M4 7L10 13L16 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div id="workMenu" hidden>
+              <a href="#case-studies"><b>Case studies</b><span>CarWise and Finch</span></a
+              ><a href="#side-quests"><b>Side quests</b><span>Smaller projects and art</span></a>
+            </div>
+          </div>
+          <a href="#about" data-nav="about">About</a><a href="#contact">Contact</a>
+        </div>
+        <a class="cvl" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </nav>
+
+    <!-- Finch concept drawings. The moon is an original stand-in character. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="mc"><circle cx="60" cy="60" r="50" /></clipPath>
+        <g id="mb">
+          <circle cx="60" cy="60" r="50" fill="#fff0f7" />
+          <g clip-path="url(#mc)">
+            <path d="M110 10V130H10Q96 118 96 52Q96 24 84 8Z" fill="#dcc9ff" />
+            <circle cx="40" cy="28" r="8" fill="#ecdcfb" />
+            <circle cx="88" cy="84" r="10" fill="#c6adf5" />
+            <circle cx="26" cy="82" r="5.5" fill="#ecdcfb" />
+          </g>
+          <ellipse cx="33" cy="69" rx="8" ry="5" fill="#ffb3d2" />
+          <ellipse cx="81" cy="69" rx="8" ry="5" fill="#ffb3d2" />
+        </g>
+        <symbol id="moonS" viewBox="0 0 120 120">
+          <use href="#mb" />
+          <path
+            d="M34 58Q41 64 48 58M66 58Q73 64 80 58M52 73Q57 77 62 73"
+            fill="none"
+            stroke="#1c1230"
+            stroke-width="3.6"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="moonH" viewBox="0 0 120 120">
+          <use href="#mb" />
+          <circle cx="41" cy="57" r="4.6" fill="#1c1230" />
+          <circle cx="73" cy="57" r="4.6" fill="#1c1230" />
+          <path d="M48 70Q57 81 66 70" fill="none" stroke="#1c1230" stroke-width="3.6" stroke-linecap="round" />
+        </symbol>
+        <path id="st" d="M0-10Q1.6-1.6 10 0Q1.6 1.6 0 10Q-1.6 1.6-10 0Q-1.6-1.6 0-10Z" />
+        <g id="ph">
+          <rect width="300" height="620" rx="44" fill="#000" />
+          <rect x="9" y="9" width="282" height="602" rx="36" fill="#1c1230" />
+          <rect x="108" y="20" width="84" height="22" rx="11" fill="#000" />
+          <text x="36" y="38" font-size="14" font-weight="600" fill="#fff0f7">8:40</text>
+        </g>
+        <g id="tabs">
+          <path d="M9 546H291" stroke="#3a2b57" stroke-width="2" />
+          <g font-size="14" text-anchor="middle">
+            <text x="62" y="588" fill="#ffc4dd" font-weight="700">Today</text>
+            <text x="150" y="588" fill="#c9bcd6">Explore</text>
+            <text x="238" y="588" fill="#c9bcd6">Me</text>
+          </g>
+          <circle cx="62" cy="564" r="4" fill="#ffc4dd" />
+        </g>
+        <symbol id="F1" viewBox="0 0 300 620">
+          <use href="#ph" />
+          <g fill="#cdb9ff">
+            <use href="#st" x="58" y="112" />
+            <use href="#st" x="246" y="148" />
+            <use href="#st" x="232" y="88" transform="translate(92 35) scale(.6)" />
+          </g>
+          <use href="#moonS" x="82" y="84" width="136" height="136" />
+          <g text-anchor="middle" fill="#fff0f7">
+            <text x="150" y="268" font-size="27" font-weight="700" letter-spacing="-.6">Good morning</text>
+            <text x="150" y="298" font-size="17" fill="#d9cdea">How much energy do</text>
+            <text x="150" y="320" font-size="17" fill="#d9cdea">you have today?</text>
+          </g>
+          <g font-size="18" font-weight="600">
+            <rect x="30" y="346" width="240" height="58" rx="18" fill="#ffc4dd" />
+            <text x="52" y="381">A little</text>
+            <rect x="30" y="414" width="240" height="58" rx="18" fill="#33245a" />
+            <text x="52" y="449" fill="#fff0f7">Some</text>
+            <rect x="30" y="482" width="240" height="58" rx="18" fill="#33245a" />
+            <text x="52" y="517" fill="#fff0f7">Plenty</text>
+          </g>
+          <g fill="#1c1230"><circle cx="246" cy="375" r="6" /></g>
+          <g fill="#cdb9ff">
+            <circle cx="246" cy="443" r="6" />
+            <circle cx="228" cy="443" r="6" />
+            <circle cx="246" cy="511" r="6" />
+            <circle cx="228" cy="511" r="6" />
+            <circle cx="210" cy="511" r="6" />
+          </g>
+          <text x="150" y="574" font-size="13.5" fill="#c9bcd6" text-anchor="middle">You can change this anytime</text>
+        </symbol>
+        <symbol id="F2" viewBox="0 0 300 620">
+          <use href="#ph" />
+          <use href="#tabs" />
+          <use href="#moonS" x="96" y="72" width="108" height="108" />
+          <g fill="#cdb9ff">
+            <use href="#st" x="66" y="104" />
+            <use href="#st" x="238" y="132" />
+          </g>
+          <g text-anchor="middle">
+            <text x="150" y="222" font-size="26" font-weight="700" letter-spacing="-.6" fill="#fff0f7">One small thing</text>
+            <text x="150" y="250" font-size="16" fill="#d9cdea">That’s enough for today.</text>
+          </g>
+          <rect x="30" y="278" width="240" height="150" rx="24" fill="#ffc4dd" />
+          <text x="52" y="318" font-size="21" font-weight="700" letter-spacing="-.4">Drink a glass</text>
+          <text x="52" y="343" font-size="21" font-weight="700" letter-spacing="-.4">of water</text>
+          <rect x="52" y="368" width="196" height="42" rx="21" />
+          <text x="150" y="395" font-size="16" font-weight="600" fill="#ffc4dd" text-anchor="middle">Done</text>
+          <text x="150" y="472" font-size="15.5" fill="#cdb9ff" text-anchor="middle" text-decoration="underline">
+            Show my other 5 goals
+          </text>
+        </symbol>
+        <symbol id="F3" viewBox="0 0 300 620">
+          <use href="#ph" />
+          <g fill="#ffc4dd">
+            <use href="#st" x="60" y="92" />
+            <use href="#st" x="244" y="112" />
+            <use href="#st" x="76" y="176" />
+          </g>
+          <use href="#moonH" x="90" y="76" width="120" height="120" />
+          <g text-anchor="middle">
+            <text x="150" y="240" font-size="26" font-weight="700" letter-spacing="-.6" fill="#fff0f7">Your day, together</text>
+            <text x="150" y="268" font-size="16" fill="#d9cdea">Everything from today, once.</text>
+          </g>
+          <g font-size="17" font-weight="600">
+            <rect x="30" y="294" width="240" height="56" rx="18" fill="#cdb9ff" />
+            <text x="52" y="328">1 goal done</text>
+            <rect x="30" y="360" width="240" height="56" rx="18" fill="#33245a" />
+            <text x="52" y="394" fill="#fff0f7">Your moon grew a little</text>
+            <rect x="30" y="426" width="240" height="56" rx="18" fill="#33245a" />
+            <text x="52" y="460" fill="#fff0f7">A friend sent a wave</text>
+          </g>
+          <rect x="30" y="512" width="240" height="54" rx="27" fill="#ffc4dd" />
+          <text x="150" y="546" font-size="17" font-weight="700" text-anchor="middle">Good night</text>
+        </symbol>
+        <g id="sc-finch">
+          <rect width="1180" height="600" fill="#ffc4dd" />
+          <g fill="#f592bd">
+            <use href="#st" transform="translate(96 120) scale(2.6)" />
+            <use href="#st" transform="translate(1092 470) scale(3)" />
+            <use href="#st" transform="translate(434 92) scale(1.8)" />
+            <use href="#st" transform="translate(752 540) scale(1.8)" />
+            <use href="#st" transform="translate(1076 106) scale(1.5)" />
+            <use href="#st" transform="translate(112 500) scale(1.6)" />
+          </g>
+          <use href="#F1" x="182" y="92" width="238" height="492" />
+          <use href="#F3" x="760" y="92" width="238" height="492" />
+          <use href="#F2" x="452" y="30" width="276" height="570" />
+        </g>
+      </defs>
+    </svg>
+    <main>
+      <!-- ============ HOME ============ -->
+      <section class="wrap on" data-view="home" data-title="Urwah Alpial, UX/UI designer">
+        <div class="in">
+          <header class="intro">
+            <h1 tabindex="-1">Hi, I’m Urwah.</h1>
+            <p class="lead">
+              I’m a UX/UI designer based in Dallas, Texas. I bring research, digital design, and visual storytelling together to make
+              complex experiences easier to understand.
+            </p>
+            <a class="btn" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
+          </header>
+          <div class="grid">
+            <a class="tile wide" href="#carwise"
+              ><span class="pic screens"
+                ><img class="b" src="images/carwise-signup.webp" alt="CarWise sign-up screen" /><span class="sh"></span
+                ><img class="a" src="images/carwise-login.webp" alt="CarWise login screen with a red car in an open hand" /></span
+              ><span class="cap"
+                ><h2>CarWise, powered by Capital One</h2>
+                <p>
+                  A guided digital experience for first-time car buyers. I led research into financing confusion, dealership pressure, and
+                  the support buyers need to feel prepared.
+                </p></span
+              ></a
+            >
+            <a class="tile wide" href="#finch"
+              ><span class="pic fin"
+                ><svg
+                  class="shot"
+                  viewBox="0 0 1180 600"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  aria-label="Three phone screens: an energy check-in, one goal for today, and an evening recap"
+                >
+                  <use href="#sc-finch" /></svg></span
+              ><span class="cap"
+                ><h2>Finch, a quieter home screen</h2>
+                <p>
+                  A concept redesign of the Finch self-care app for low-energy days, based on published reviews and design critiques.
+                </p></span
+              ></a
+            >
+            <article>
+              <button class="pic pu zoom ehr" type="button">
+                <img src="images/practice-ehr.svg" alt="Practice EHR patient search screen with sample data" />
+              </button>
+              <div class="cap">
+                <h3>Practice EHR</h3>
+                <b>Assistant UX/UI Designer</b>
+                <p>
+                  Web and interface design for a medical software company. Screen redrawn at full quality, with sample data, not real
+                  patients.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span class="pic bk"
+                ><svg
+                  viewBox="0 0 500 400"
+                  role="img"
+                  aria-label="The letters A B C in English and the first three letters in Urdu"
+                  style="height: 100%"
+                >
+                  <g fill="#ffc4dd">
+                    <text x="70" y="146" font-size="132" font-weight="700" textLength="360" lengthAdjust="spacing">ABC</text>
+                  </g>
+                  <g fill="#cdb9ff">
+                    <path
+                      transform="translate(398 306) scale(0.135)"
+                      d="M119 -101 94 -107Q99 -127 105 -180Q111 -232 115 -323L127 -594Q129 -646 133 -685Q137 -724 146 -759Q154 -794 170 -834Q186 -874 211 -928L235 -920Q228 -898 220 -848Q213 -797 208 -706L192 -414Q188 -336 170 -256Q151 -175 119 -101Z"
+                    />
+                    <path
+                      transform="translate(231 306) scale(0.135)"
+                      d="M577 350Q556 328 542 315Q527 302 515 292Q503 281 488 271V262Q495 251 508 236Q520 220 535 204Q550 188 562 176Q575 163 581 159H591Q631 185 652 206Q674 226 674 248Q674 271 648 298Q623 324 585 350ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                    />
+                    <path
+                      transform="translate(57 306) scale(0.135)"
+                      d="M502 362Q479 340 464 326Q450 313 439 303Q428 293 413 283V273Q420 263 433 248Q446 232 460 216Q475 200 488 188Q500 175 506 171H516Q542 187 558 200Q574 213 584 225Q598 208 612 193Q626 178 638 167Q649 156 654 153H664Q704 178 726 198Q747 219 747 242Q747 265 722 292Q696 318 659 344H651Q645 336 638 330Q630 323 619 313Q608 303 588 287Q569 320 511 362ZM578 501Q564 486 550 474Q537 462 524 451Q512 440 499 430V422Q512 404 528 386Q545 369 560 354Q576 340 585 334H593Q621 353 642 374Q664 395 664 414Q664 431 646 450Q628 470 586 501ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                    />
+                  </g></svg
+              ></span>
+              <div class="cap">
+                <h3>Breaking Barriers</h3>
+                <b>Director of Creative Services &amp; Marketing</b>
+                <p>Social media posts and a marketing website for a nonprofit teaching children English and Urdu in Pakistan.</p>
+              </div>
+            </article>
+            <article class="last">
+              <button class="pic pk zoom" type="button">
+                <img src="images/little-leaders-schedule.webp" alt="Little Leaders Montessori virtual class schedule" />
+              </button>
+              <div class="cap">
+                <h3>Little Leaders Montessori</h3>
+                <b>Head Creative Director</b>
+                <p>Social media, marketing campaigns, and promotional materials.</p>
+              </div>
+            </article>
+          </div>
+          <header class="sub">
+            <h2>Posters and illustration</h2>
+            <p>Tap any piece to see it larger, or visit <a href="#side-quests">Side quests</a>.</p>
+          </header>
+          <div class="wall">
+            <figure>
+              <button class="pic pk zoom" type="button">
+                <img src="images/spaced-out-poster.webp" alt="Spaced Out poster: purple line-drawn mountains under a field of planets" />
+              </button>
+              <figcaption>Spaced Out poster</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pu zoom" type="button">
+                <img src="images/prescription.webp" alt="Ink drawing of a pill bottle with tiny people among the pills" />
+              </button>
+              <figcaption>Prescription illustration</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pk zoom" type="button">
+                <img src="images/spca-poster.webp" alt="SPCA pet adoption poster at a bus stop" />
+              </button>
+              <figcaption>SPCA adoption poster</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pu zoom" type="button">
+                <img src="images/summer-24.webp" alt="Comic-style pink and black summer event graphic" />
+              </button>
+              <figcaption>Summer 24 event graphic</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pk zoom" type="button">
+                <img src="images/moon.webp" alt="Ink drawing of a striped crescent moon with clouds and stars" />
+              </button>
+              <figcaption>Moon illustration</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pu zoom" type="button">
+                <img src="images/contact-poster.webp" alt="Contact poster with a blue brain, wifi and bluetooth symbols" />
+              </button>
+              <figcaption>Contact poster</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CARWISE CASE STUDY ============ -->
+      <article class="wrap" data-view="carwise" data-tab="work" data-title="CarWise case study by Urwah Alpial">
+        <div class="in">
+          <header class="head">
+            <a class="back" href="#case-studies" aria-label="Back to case studies"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">CarWise, powered by Capital One</h1>
+            <p class="lead">
+              A guided digital experience that helps first-time car buyers prepare for financing, understand pricing, and approach
+              dealerships with more confidence.
+            </p>
+          </header>
+          <span class="pic screens"
+            ><img class="b" src="images/carwise-signup.webp" alt="CarWise sign-up screen" /><span class="sh"></span
+            ><img class="a" src="images/carwise-login.webp" alt="CarWise login screen"
+          /></span>
+          <dl class="meta">
+            <div>
+              <dt>My role</dt>
+              <dd>Research Lead: survey, interview insights, and wireframes</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>Urwah Alpial, Angelly Tejada, Chunnu Ghimire, Asmaa Adi, and Mason Thomas</dd>
+            </div>
+            <div>
+              <dt>Project</dt>
+              <dd>Applied Experience Design, UT Dallas, with Capital One</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Figma, Adobe Creative Suite, Procreate, Notion, and PowerPoint</dd>
+            </div>
+          </dl>
+
+          <section class="sec">
+            <h2>The challenge</h2>
+            <div>
+              <p>
+                Capital One designers challenged our team to find out why buying a car feels so confusing and intimidating the first time.
+              </p>
+              <p>
+                We found gaps in financing knowledge, realistic pricing, hidden fees, and negotiation. So we designed CarWise to prepare
+                buyers before they step into a dealership.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>Listening to <span class="nb">first-time</span> buyers</h2>
+            <div>
+              <p>
+                I led the research. We got 110 survey responses and interviewed five people, mostly students and alumni ages 18 to 23. I
+                asked how confident they felt about financing, what worried them about dealerships, who they went to for advice, and what
+                they wished they’d known at the start.
+              </p>
+            </div>
+            <div class="stats full">
+              <ul>
+                <li style="--v: 78%; --c: #ffc4dd">
+                  <b>78%</b>
+                  <div>
+                    <p>felt anxious and unsure how to start buying a car with a loan</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 74%; --c: #cdb9ff">
+                  <b>74%</b>
+                  <div>
+                    <p>were confused by auto and banking terms such as APR</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 58%; --c: #ffc4dd">
+                  <b>58%</b>
+                  <div>
+                    <p>had never checked their credit score</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 20%; --c: #cdb9ff">
+                  <b>20%</b>
+                  <div>
+                    <p>felt confident about how credit scores and loans connect</p>
+                    <i></i>
+                  </div>
+                </li>
+              </ul>
+              <p class="small">Survey of 110 people. 90% were under 25, and 80% were students.</p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>What we heard</h2>
+            <div><p>Three themes came up again and again, and each one pointed to something CarWise needed to do.</p></div>
+            <ul class="three full">
+              <li class="pk">
+                <h3>Confidence</h3>
+                <p>Many people weren’t sure about APR, loan length, or what they’d pay in total.</p>
+                <p>Simple, clear financial education</p>
+              </li>
+              <li class="pu">
+                <h3>Pressure</h3>
+                <p>They feared dealership pressure and didn’t know how to respond to unfamiliar fees or add-ons.</p>
+                <p>Negotiation guidance and warning signs</p>
+              </li>
+              <li style="background: #f1ebff; color: #000">
+                <h3>Support</h3>
+                <p>Several leaned on friends or family because they felt unprepared to decide alone.</p>
+                <p>Help that builds independence</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>Designing for Max</h2>
+            <div>
+              <p>
+                We turned those patterns into Max Thomas, a fictional 20-year-old student in Richardson, Texas. Without a car, he relies on
+                friends and family and sometimes misses events. He’s scared of paying too much or being misled by a dealer. Max kept the
+                team focused on clarity, confidence, and practical support.
+              </p>
+            </div>
+            <button class="shotbox big pk zoomer full" type="button">
+              <img src="images/carwise-persona.webp" alt="Design persona for Max Thomas, with his bio, facts and frustrations" />
+            </button>
+          </section>
+
+          <section class="sec">
+            <h2>What was already out there</h2>
+            <div><p>I wanted to know where buyers get help today, and what’s missing when they do.</p></div>
+            <ul class="cmp full">
+              <li>
+                <h3>Chase Bank Education Center</h3>
+                <p><span>What works</span>A trusted name, calculators, and a clear path from learning to applying</p>
+                <p><span>What’s missing</span>Content tied to the bank’s own products can feel less neutral</p>
+              </li>
+              <li>
+                <h3>NerdWallet’s <b class="nb" style="font-weight: inherit">first-time</b> car buyer guide</h3>
+                <p><span>What works</span>Compares financing options, with detailed budgeting guidance</p>
+                <p><span>What’s missing</span>Sends people to other sites to apply or buy, which breaks up the journey</p>
+              </li>
+              <li>
+                <h3>Reddit’s personal finance community</h3>
+                <p><span>What works</span>Firsthand experiences, plus the option to ask anonymously</p>
+                <p><span>What’s missing</span>Advice can be unverified and hard to find in long threads</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="side">
+            <div>
+              <h2>Mapping the flow</h2>
+              <p>
+                We explored structure before visual details. The flow takes a buyer from sign-in to browsing and comparing cars, into the
+                learning center, and on to financing options.
+              </p>
+              <p>Low-fidelity wireframes covered review transparency, price comparison, dealership evaluation, and negotiation lessons.</p>
+            </div>
+            <button class="shotbox pu zoomer" type="button">
+              <img src="images/carwise-flow.webp" alt="CarWise user flow diagram from sign-in through the learning center to financing" />
+            </button>
+          </section>
+
+          <section class="side">
+            <div>
+              <h2>Building the brand</h2>
+              <p>
+                Deep navy and bold red bring stability, and warm gold makes it approachable. Montserrat and Esteban keep it readable, with
+                Lucide icons throughout.
+              </p>
+              <div class="sw" role="img" aria-label="CarWise colors: navy, red and gold">
+                <i style="background: #252060"></i><i style="background: #ed3f36"></i><i style="background: #faae40"></i>
+              </div>
+            </div>
+            <button class="shotbox zoomer" style="background: #f1ebff" type="button">
+              <img src="images/carwise-brand.webp" alt="CarWise logo and illustration of a car and coin in an open hand" />
+            </button>
+          </section>
+
+          <section class="sec">
+            <h2>The prototype</h2>
+            <div>
+              <p>
+                We built a Figma prototype that brings financial preparation, transparent pricing, and dealership support together. This
+                “Get Pre-Qualified” screen tells buyers what they’ll need and what happens next. It’s a student concept, not a live
+                financing service.
+              </p>
+            </div>
+            <a class="vid full" href="https://youtu.be/oHxQhPPV0MA" target="_blank" rel="noopener"
+              ><img src="images/carwise-prototype.webp" alt="Get Pre-Qualified screen from the CarWise prototype video" /><span
+                >Watch the prototype walkthrough on YouTube</span
+              ></a
+            >
+          </section>
+
+          <section class="sec">
+            <h2>What I took away</h2>
+            <div>
+              <p>
+                First-time buyers need emotional support alongside financial information. Their stories moved us toward guidance people can
+                understand and prepare with before they visit a dealership.
+              </p>
+              <p>Next, I’d test the prototype with first-time buyers and use their feedback to refine the flow.</p>
+            </div>
+          </section>
+
+          <a class="next" href="#finch"
+            ><b>Next: Finch redesign</b
+            ><svg viewBox="0 0 44 44" aria-hidden="true">
+              <path
+                d="M6 22H37M24 9L37 22L24 35"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></a>
+        </div>
+      </article>
+
+      <!-- ============ CASE STUDIES ============ -->
+      <section class="wrap" data-view="case-studies" data-tab="work" data-title="Case studies by Urwah Alpial">
+        <div class="in">
+          <header class="bar">
+            <a class="back" href="#home" aria-label="Back home"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">Case studies</h1>
+          </header>
+          <div class="col">
+            <a class="proj" href="#carwise"
+              ><span class="cover"
+                ><span class="half wt"><img src="images/carwise-brand.webp" alt="" /></span
+                ><span class="half pu"
+                  ><img class="w1" src="images/carwise-signup.webp" alt="" /><img
+                    class="w2"
+                    src="images/carwise-login.webp"
+                    alt="CarWise login and sign-up screens" /></span></span
+              ><span class="line"><b>CarWise, powered by Capital One</b><span>2025</span></span
+              ><span class="trio"
+                ><span><b>The question</b>Why does buying a first car feel so confusing?</span
+                ><span><b>The research</b>110 survey responses and 5 interviews</span
+                ><span><b>The result</b>A Figma prototype from a UT Dallas team capstone</span></span
+              ></a
+            >
+            <a class="proj" href="#finch"
+              ><span class="cover"
+                ><span class="half pu"
+                  ><span class="nm">Finch<br />redesign</span></span
+                ><span class="half pk"
+                  ><svg viewBox="0 0 400 400" role="img" aria-label="Three phone screens from the Finch concept">
+                    <g transform="rotate(-13 110 260)"><use href="#F1" x="12" y="96" width="158" height="327" /></g>
+                    <g transform="rotate(13 300 250)"><use href="#F3" x="232" y="70" width="158" height="327" /></g>
+                    <use href="#F2" x="112" y="44" width="178" height="368" /></svg></span></span
+              ><span class="line"><b>Finch, a quieter home screen</b><span>2026</span></span
+              ><span class="trio"
+                ><span><b>The question</b>How can a self-care app feel doable on a low-energy day?</span
+                ><span><b>The research</b>A published study, reviews, critiques, and app guides</span
+                ><span><b>The result</b>Wireframes, final screens, and a prototype you can tap</span></span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SIDE QUESTS ============ -->
+      <section class="wrap" data-view="side-quests" data-tab="work" data-title="Side quests by Urwah Alpial">
+        <div class="in">
+          <header class="bar">
+            <a class="back" href="#home" aria-label="Back home"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">Side quests</h1>
+          </header>
+          <div class="col">
+            <button class="proj" type="button" data-zoom="q-ehr">
+              <span class="cover one pu"
+                ><span class="nm">Practice EHR</span
+                ><img id="q-ehr" src="images/practice-ehr.svg" alt="Practice EHR patient search screen with sample data" /></span
+              ><span class="line"><b>Practice EHR</b><span>UX/UI design</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-sched">
+              <span class="cover"
+                ><span class="half pk art"
+                  ><img
+                    id="q-sched"
+                    src="images/little-leaders-schedule.webp"
+                    alt="Little Leaders Montessori virtual class schedule" /></span
+                ><span class="half pu"
+                  ><span class="nm">Little<br />Leaders</span></span
+                ></span
+              ><span class="line"><b>Little Leaders Montessori</b><span>Class schedule</span></span>
+            </button>
+            <div class="proj">
+              <span class="cover"
+                ><span class="half pk"
+                  ><span class="nm">Breaking<br />Barriers</span></span
+                ><span class="half outl"
+                  ><svg viewBox="0 0 500 400" role="img" aria-label="The letters A B C in English and the first three letters in Urdu">
+                    <g fill="#ffc4dd">
+                      <text x="70" y="146" font-size="132" font-weight="700" textLength="360" lengthAdjust="spacing">ABC</text>
+                    </g>
+                    <g fill="#cdb9ff">
+                      <path
+                        transform="translate(398 306) scale(0.135)"
+                        d="M119 -101 94 -107Q99 -127 105 -180Q111 -232 115 -323L127 -594Q129 -646 133 -685Q137 -724 146 -759Q154 -794 170 -834Q186 -874 211 -928L235 -920Q228 -898 220 -848Q213 -797 208 -706L192 -414Q188 -336 170 -256Q151 -175 119 -101Z"
+                      />
+                      <path
+                        transform="translate(231 306) scale(0.135)"
+                        d="M577 350Q556 328 542 315Q527 302 515 292Q503 281 488 271V262Q495 251 508 236Q520 220 535 204Q550 188 562 176Q575 163 581 159H591Q631 185 652 206Q674 226 674 248Q674 271 648 298Q623 324 585 350ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                      />
+                      <path
+                        transform="translate(57 306) scale(0.135)"
+                        d="M502 362Q479 340 464 326Q450 313 439 303Q428 293 413 283V273Q420 263 433 248Q446 232 460 216Q475 200 488 188Q500 175 506 171H516Q542 187 558 200Q574 213 584 225Q598 208 612 193Q626 178 638 167Q649 156 654 153H664Q704 178 726 198Q747 219 747 242Q747 265 722 292Q696 318 659 344H651Q645 336 638 330Q630 323 619 313Q608 303 588 287Q569 320 511 362ZM578 501Q564 486 550 474Q537 462 524 451Q512 440 499 430V422Q512 404 528 386Q545 369 560 354Q576 340 585 334H593Q621 353 642 374Q664 395 664 414Q664 431 646 450Q628 470 586 501ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                      />
+                    </g></svg></span></span
+              ><span class="line"><b>Breaking Barriers</b><span>Website and social media</span></span>
+            </div>
+            <button class="proj" type="button" data-zoom="q-eid">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-eid"
+                    src="images/eid-mubarak.webp"
+                    alt="Little Leaders Montessori Eid graphic with children holding their Eid cards, faces covered by flowers" /></span
+                ><span class="half pk"
+                  ><span class="nm">Eid<br />Mubarak</span></span
+                ></span
+              ><span class="line"><b>Eid Mubarak</b><span>Holiday graphic</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-space">
+              <span class="cover"
+                ><span class="half pu"
+                  ><span class="nm">Spaced<br />Out</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-space"
+                    src="images/spaced-out-poster.webp"
+                    alt="Spaced Out poster: purple line-drawn mountains under a field of planets" /></span></span
+              ><span class="line"><b>Spaced Out</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-rx">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-rx"
+                    src="images/prescription.webp"
+                    alt="Ink drawing of a pill bottle with tiny people among the pills" /></span
+                ><span class="half pk"><span class="nm" style="font-size: 6.7cqw">Prescription</span></span></span
+              ><span class="line"><b>Prescription</b><span>Illustration</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-moon">
+              <span class="cover"
+                ><span class="half outl"><span class="nm">Moon</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-moon"
+                    src="images/moon.webp"
+                    alt="Ink drawing of a striped crescent moon with clouds and stars" /></span></span
+              ><span class="line"><b>Moon</b><span>Illustration</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-summer">
+              <span class="cover"
+                ><span class="half pk art"
+                  ><img id="q-summer" src="images/summer-24.webp" alt="Comic-style pink and black summer event graphic" /></span
+                ><span class="half pu"
+                  ><span class="nm">Summer<br />24</span></span
+                ></span
+              ><span class="line"><b>Summer 24</b><span>Event graphic</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-spca">
+              <span class="cover"
+                ><span class="half pk"
+                  ><span class="nm">Adopt,<br />don’t shop</span></span
+                ><span class="half pu art"
+                  ><img id="q-spca" src="images/spca-poster.webp" alt="SPCA pet adoption poster at a bus stop" /></span></span
+              ><span class="line"><b>SPCA adoption poster</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-contact">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-contact"
+                    src="images/contact-poster.webp"
+                    alt="Contact poster with a blue brain, wifi and bluetooth symbols" /></span
+                ><span class="half outl"><span class="nm">Contact</span></span></span
+              ><span class="line"><b>Contact</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-isl">
+              <span class="cover"
+                ><span class="half pu"
+                  ><span class="nm">Islamabad<br />2024</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-isl"
+                    src="images/islamabad-poster.webp"
+                    alt="Islamabad 2024 poster: line drawing of the Faisal Mosque with flowers above it and Olympic rings below" /></span></span
+              ><span class="line"><b>Islamabad 2024</b><span>Poster</span></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FINCH CASE STUDY ============ -->
+      <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+          <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="4" />
+            <feDisplacementMap in="SourceGraphic" scale="4.5" />
+          </filter>
+          <g id="skp">
+            <path d="M24 14H176A14 14 0 0 1 190 28V332A14 14 0 0 1 176 346H24A14 14 0 0 1 10 332V28A14 14 0 0 1 24 14Z" fill="#fff" />
+            <path d="M78 27H122" stroke-width="4" />
+          </g>
+        </defs>
+      </svg>
+      <article class="wrap" data-view="finch" data-tab="work" data-title="Finch redesign case study by Urwah Alpial">
+        <div class="in">
+          <header class="head">
+            <a class="back" href="#case-studies" aria-label="Back to case studies"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">Finch, a quieter home screen</h1>
+            <p class="lead">A concept redesign of the Finch self-care app for the days when you don’t have much energy.</p>
+          </header>
+          <span class="pic fin"
+            ><svg
+              class="shot"
+              viewBox="0 0 1180 600"
+              preserveAspectRatio="xMidYMid slice"
+              role="img"
+              aria-label="Three phone screens: an energy check-in, one goal for today, and an evening recap"
+            >
+              <use href="#sc-finch" /></svg
+          ></span>
+          <dl class="meta">
+            <div>
+              <dt>Project</dt>
+              <dd>Personal concept, not affiliated with Finch</dd>
+            </div>
+            <div>
+              <dt>Research</dt>
+              <dd>A published study, reviews, design critiques, and app guides</dd>
+            </div>
+            <div>
+              <dt>Made</dt>
+              <dd>Sketches, wireframes, a visual system, final screens, and a prototype</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Concept, not yet tested with users</dd>
+            </div>
+          </dl>
+          <div class="jump" aria-label="Jump to a section">
+            <button type="button" data-j="f-research">Research</button><button type="button" data-j="f-ideas">Ideas</button
+            ><button type="button" data-j="f-wire">Wireframes</button><button type="button" data-j="f-proto">Prototype</button
+            ><button type="button" data-j="f-final">Final screens</button>
+          </div>
+
+          <div class="tldr">
+            <div>
+              <h2>The problem</h2>
+              <p>
+                Finch helps people take care of themselves. But its home screen asks for a lot of attention on the days people have the
+                least to give.
+              </p>
+            </div>
+            <div>
+              <h2>The idea</h2>
+              <p>Ask how much energy someone has, then show a day that fits: one goal, three, or all of them.</p>
+            </div>
+            <div>
+              <h2>The result</h2>
+              <p>A calmer daily flow. In the prototype, it takes two taps to go from opening the app to finishing a goal.</p>
+            </div>
+          </div>
+
+          <section class="sec">
+            <h2>Why Finch</h2>
+            <div>
+              <p>
+                Finch turns self-care into looking after a small pet. You finish real goals, and your pet grows with you. That’s the part
+                people love, so I wanted to protect it.
+              </p>
+              <p>
+                I was more interested in the hard days. If you open the app with almost nothing left, a long list and a busy screen can feel
+                like one more thing to manage.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>How it works today</h2>
+            <div>
+              <p>
+                I read Finch’s guide for new users to map the basic loop. The home screen also leads to quests, a shop, friends, and
+                seasonal events, and your streak updates whenever you check in.
+              </p>
+            </div>
+            <ol class="loop full">
+              <li>You finish a goal in real life</li>
+              <li>Your pet gains energy</li>
+              <li>It goes on an adventure</li>
+              <li>It comes back with a story or a discovery</li>
+            </ol>
+          </section>
+
+          <section class="sec" id="f-research">
+            <h2>What people are saying</h2>
+            <div>
+              <p>
+                I started with what’s already published: one academic study, three reviews, and two design critiques. Four problems kept
+                showing up.
+              </p>
+            </div>
+            <ul class="four full">
+              <li class="pk">
+                <h3>Too much at once</h3>
+                <p>
+                  A 2025 design critique found the daily checklist competing with shops, journeys, community spaces, and upgrade prompts.
+                </p>
+                <p>Show today first</p>
+              </li>
+              <li class="pu">
+                <h3>Rewards pile up</h3>
+                <p>A Slate writer got a burst of notifications each time she finished a goal. She deleted the app after about six weeks.</p>
+                <p>Save the rewards for later</p>
+              </li>
+              <li class="pl">
+                <h3>Hard to learn</h3>
+                <p>A YourStory reviewer found no walkthrough, and nothing explaining energy points, rainbow stones, or adventures.</p>
+                <p>Keep the reward simple</p>
+              </li>
+              <li class="pn">
+                <h3>Rewards can take over</h3>
+                <p>
+                  In a 2026 study, a researcher used a self-care app with a virtual pet for nine months. It helped at first. Later, the
+                  rewards became the reason to open it.
+                </p>
+                <p>Help people finish and leave</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>What already works</h2>
+            <div>
+              <p>
+                Not everyone wants less. An Engadget reviewer keeps more than 20 goals on her list and says the app never scolds her for
+                missing one. The full list needs to stay for people like her.
+              </p>
+              <p>
+                Finch also has a Pause Mode that saves your streak and hides your goals while you rest. It’s a good safety net, but it’s all
+                or nothing. I didn’t find anything for the days in between.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>How other apps handle a hard day</h2>
+            <div><p>I compared three other apps to see what happens when someone can’t do much.</p></div>
+            <ul class="cmp full">
+              <li>
+                <h3>Habitica</h3>
+                <p><span>On a hard day</span>Missing a daily task costs your character health, unless you pause damage in settings</p>
+                <p><span>What I took from it</span>Never make a tired person go to settings to avoid a penalty</p>
+              </li>
+              <li>
+                <h3>Daylio</h3>
+                <p><span>On a hard day</span>You can log your whole day in two taps, with no typing</p>
+                <p><span>What I took from it</span>Two taps is a good limit for low energy</p>
+              </li>
+              <li>
+                <h3>How We Feel</h3>
+                <p><span>On a hard day</span>Check-ins sort feelings into color groups, including how much energy they carry</p>
+                <p><span>What I took from it</span>Energy is a simple, honest thing to ask about</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>Who I’m designing for</h2>
+            <div>
+              <p>Dani is a proto-persona. I made her up from the patterns in the reviews, so she’s a guess to test, not a finding.</p>
+            </div>
+            <div class="per full">
+              <div>
+                <h3>Dani, 24</h3>
+                <p>Works part time, takes classes, and downloaded Finch after a rough month.</p>
+              </div>
+              <div>
+                <h3>On a good day</h3>
+                <p>Checks off six or seven goals and enjoys dressing up her pet.</p>
+              </div>
+              <div>
+                <h3>On a hard day</h3>
+                <p>Opens the app, sees everything she hasn’t done, and closes it.</p>
+              </div>
+              <div>
+                <h3>What she needs</h3>
+                <p>One thing she can finish, and permission for that to be enough.</p>
+              </div>
+            </div>
+          </section>
+
+          <p class="ask">How might we make Finch feel doable on a low-energy day, without taking away what people love?</p>
+
+          <section class="sec" id="f-ideas">
+            <h2>Three directions</h2>
+            <div><p>I sketched three ways to answer that, then compared what each one asks of a tired person.</p></div>
+            <ul class="sk full">
+              <li>
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a quiet mode switch in settings">
+                  <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <path
+                      d="M30 92H120M30 132H104M30 252H126M30 292H98M146 86h22v12h-22zM146 126h22v12h-22zM146 246h22v12h-22zM146 286h22v12h-22z"
+                    />
+                    <path d="M22 164H178V224H22Z" fill="#ffc4dd" />
+                    <path d="M138 184H168V204H138Z" fill="#fff" />
+                    <circle cx="160" cy="194" r="6" fill="#1c1230" />
+                  </g>
+                  <g fill="#1c1230">
+                    <text x="30" y="66" font-size="23">Settings</text>
+                    <text x="32" y="201" font-size="20">Quiet mode</text>
+                  </g>
+                </svg>
+                <h3>A. Quiet mode</h3>
+                <p>A switch that hides everything except goals.</p>
+                <p><b>Good:</b> simple, and easy to ignore.</p>
+                <p><b>Not so good:</b> you have to find it and set it up on the day you feel worst.</p>
+              </li>
+              <li>
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of one goal with the rest locked">
+                  <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <path d="M24 80H176V170H24Z" fill="#cdb9ff" />
+                    <path d="M24 188H176V226H24ZM24 240H176V278H24ZM24 292H176V330H24Z" stroke-dasharray="7 7" />
+                    <path
+                      d="M92 206h16v12h-16zM95 206v-5a5 5 0 0 1 10 0v5M92 258h16v12h-16zM95 258v-5a5 5 0 0 1 10 0v5M92 310h16v12h-16zM95 310v-5a5 5 0 0 1 10 0v5"
+                    />
+                  </g>
+                  <g fill="#1c1230">
+                    <text x="36" y="62" font-size="21">First, this one</text>
+                    <text x="46" y="132" font-size="22">Drink water</text>
+                  </g>
+                </svg>
+                <h3>B. One at a time</h3>
+                <p>Show one goal and lock the rest until it’s done. A 2026 critique suggested this for quests.</p>
+                <p><b>Good:</b> very focused.</p>
+                <p><b>Not so good:</b> if the first goal is the hard one, you’re stuck.</p>
+              </li>
+              <li class="win">
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of an energy question with three answers">
+                  <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <circle cx="100" cy="86" r="32" />
+                    <path d="M86 84q5 5 10 0M106 84q5 5 10 0M95 97q5 4 10 0" />
+                    <path d="M26 190H174V228H26ZM26 240H174V278H26ZM26 290H174V328H26Z" fill="#fff0f7" />
+                  </g>
+                  <g fill="#1c1230" text-anchor="middle">
+                    <text x="100" y="146" font-size="20">How much energy</text>
+                    <text x="100" y="168" font-size="20">today?</text>
+                    <text x="100" y="216" font-size="20">a little</text>
+                    <text x="100" y="266" font-size="20">some</text>
+                    <text x="100" y="316" font-size="20">plenty</text>
+                  </g>
+                </svg>
+                <h3>C. Ask, then fit the day</h3>
+                <p>One question sets how many goals you see.</p>
+                <p><b>Good:</b> no setup, and it works for good days and hard days.</p>
+                <p><b>Not so good:</b> it adds one tap each morning.</p>
+                <p><b>I chose this one.</b> It’s the only idea that changes with the person.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>The new flow</h2>
+            <div>
+              <p>Every answer leads somewhere useful, including “I can’t today.” Nobody has to dig through settings to get a break.</p>
+            </div>
+            <div class="flow full">
+              <div><b>Open the app</b></div>
+              <div><b>How much energy do you have?</b><small>Change it anytime</small></div>
+              <div>
+                <span>A little: one goal</span><span>Some: three goals</span><span>Plenty: the full list</span
+                ><span class="r">Rest day: no goals, streak is safe</span>
+              </div>
+              <div><b>Finish a goal</b><small>One calm response, then you can leave</small></div>
+              <div><b>Evening recap</b><small>All the rewards, once</small></div>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>Rethinking the home screen</h2>
+            <div><p>I mapped what asks for your attention. Then I gave most of the space to two things: your pet and today.</p></div>
+            <div class="map full">
+              <figure>
+                <figcaption>Now</figcaption>
+                <div class="now"><i class="on">Daily goals</i><i>Shops</i><i>Guided journeys</i><i>Community</i><i>Upgrade prompts</i></div>
+              </figure>
+              <figure>
+                <figcaption>Concept</figcaption>
+                <div class="new"><i class="p">Your pet</i><i class="on">Today’s goals, sized to your energy</i><i>Explore</i></div>
+              </figure>
+            </div>
+            <p class="small full">
+              A simplified map of what competes for attention, based on the 2025 critique. It isn’t a copy of the real layout.
+            </p>
+          </section>
+
+          <section class="sec" id="f-wire">
+            <h2>Wireframes</h2>
+            <div>
+              <p>I worked in gray first, so I could focus on order and wording. If a screen only made sense with color, it wasn’t ready.</p>
+            </div>
+            <div class="gal g3 full" id="wires"></div>
+          </section>
+
+          <section class="sec">
+            <h2>What changed along the way</h2>
+            <div><p>Three early ideas didn’t hold up once I walked through them as Dani on a hard day.</p></div>
+            <ul class="chg full">
+              <li>
+                <div class="cell">
+                  <p>Early sketch</p>
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a one to ten energy slider">
+                    <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <circle cx="100" cy="92" r="32" />
+                      <path d="M86 90q5 5 10 0M106 90q5 5 10 0M95 103q5 4 10 0" />
+                      <path d="M30 224H170M30 216v16M170 216v16" />
+                      <circle cx="84" cy="224" r="12" fill="#ffc4dd" />
+                      <path d="M44 290H156V326H44Z" />
+                    </g>
+                    <g fill="#1c1230" text-anchor="middle">
+                      <text x="100" y="158" font-size="20">Rate your energy</text>
+                      <text x="84" y="202" font-size="26">4?</text>
+                      <text x="30" y="256" font-size="18">1</text>
+                      <text x="168" y="256" font-size="18">10</text>
+                      <text x="100" y="315" font-size="20">Next</text>
+                    </g>
+                  </svg>
+                </div>
+                <div class="cell">
+                  <p>Final</p>
+                  <div class="fr" data-s="in"></div>
+                </div>
+                <div class="tx">
+                  <h3>A number became a word</h3>
+                  <p>
+                    I started with a slider from 1 to 10. But deciding between a 4 and a 5 is its own little task. Three plain answers are
+                    faster, and each one clearly changes what comes next.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="cell">
+                  <p>Early sketch</p>
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of reward pop-ups stacked on a goal">
+                    <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <path d="M26 64H174M26 88H140M26 112H160M26 312H174" stroke="#b9a9d6" />
+                      <path d="M28 96H158V160H28Z" fill="#cdb9ff" />
+                      <path d="M44 152H176V216H44Z" fill="#ffc4dd" />
+                      <path d="M26 208H160V272H26Z" fill="#fff0f7" />
+                    </g>
+                    <g fill="#1c1230">
+                      <text x="44" y="134" font-size="21">+5 energy!</text>
+                      <text x="58" y="191" font-size="21">New story!</text>
+                      <text x="42" y="247" font-size="21">New in shop!</text>
+                    </g>
+                  </svg>
+                </div>
+                <div class="cell">
+                  <p>Final</p>
+                  <div class="fr" data-s="done"></div>
+                </div>
+                <div class="tx">
+                  <h3>Pop-ups became one calm line</h3>
+                  <p>
+                    My first version celebrated every goal with its own pop-ups, which is the exact problem from the research. Now finishing
+                    a goal changes one line and the moon’s face. Everything else waits for the evening recap.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="cell">
+                  <p>Early sketch</p>
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a home screen with five tabs">
+                    <g filter="url(#wob)" fill="none" stroke="#1c1230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <path d="M26 84H174V124H26ZM26 136H174V176H26ZM26 188H174V228H26Z" fill="#fff0f7" />
+                      <path d="M10 290H190" />
+                      <path d="M20 300h24v20h-24zM54 300h24v20h-24zM88 300h24v20h-24zM122 300h24v20h-24zM156 300h24v20h-24z" />
+                      <path d="M50 292V344M84 292V344M118 292V344M152 292V344" stroke="#b9a9d6" />
+                    </g>
+                    <g fill="#1c1230">
+                      <text x="28" y="66" font-size="22">Today</text>
+                      <text x="38" y="111" font-size="19">Drink water</text>
+                      <text x="38" y="163" font-size="19">Step outside</text>
+                      <text x="38" y="215" font-size="19">Text a friend</text>
+                      <text x="24" y="272" font-size="17">5 tabs is too many</text>
+                    </g>
+                  </svg>
+                </div>
+                <div class="cell">
+                  <p>Final</p>
+                  <div class="fr" data-s="some"></div>
+                </div>
+                <div class="tx">
+                  <h3>Five tabs became three</h3>
+                  <p>
+                    Shops, friends, and journeys each had a tab, so they still competed with today. Putting them together in Explore keeps
+                    them one tap away without asking for attention.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>The look</h2>
+            <div>
+              <p>
+                I wanted it to feel like the end of the day: dark, soft, and quiet. Pink always means “do this next,” and purple means
+                “done.” I checked every text color against its background.
+              </p>
+            </div>
+            <div class="sysg full">
+              <div>
+                <h3>Color and contrast</h3>
+                <div class="cols" id="cols"></div>
+              </div>
+              <div class="ty">
+                <h3>Type</h3>
+                <p><b style="font-size: 25px; font-weight: 600; letter-spacing: -0.02em">One small thing</b><span>Title, 25 px</span></p>
+                <p><b style="font-weight: 600; font-size: 16px">Drink a glass of water</b><span>Goal, 16 px</span></p>
+                <p><b style="font-weight: 400; font-size: 16px">That’s enough for today.</b><span>Body, 16 px</span></p>
+              </div>
+              <div>
+                <h3>The companion</h3>
+                <div class="moons">
+                  <figure>
+                    <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#moonS" /></svg>
+                    <figcaption>Resting with you</figcaption>
+                  </figure>
+                  <figure>
+                    <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#moonH" /></svg>
+                    <figcaption>After a goal</figcaption>
+                  </figure>
+                </div>
+                <p class="small" style="margin-top: 12px">It never looks sad or disappointed. The moon is my stand-in for Finch’s pet.</p>
+              </div>
+              <div>
+                <h3>Goal states</h3>
+                <div aria-hidden="true" class="dev parts" style="height: auto; width: auto; border: 0; text-align: left">
+                  <span class="it">To do<i class="ck"></i></span><span class="it" aria-pressed="true">Done<i class="ck"></i></span
+                  ><span class="it hot mid">Next step</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="proto" id="f-proto">
+            <div>
+              <h2>Try the prototype</h2>
+              <ol>
+                <li>
+                  <h3>Ask before showing the list</h3>
+                  <p>“A little” shows one goal, “Some” shows three, and “Plenty” shows them all. The rest is always one tap away.</p>
+                </li>
+                <li>
+                  <h3>Give today its own space</h3>
+                  <p>Shops, journeys, and friends live in Explore. They’re still there, but they wait until you go looking.</p>
+                </li>
+                <li>
+                  <h3>Save the rewards for tonight</h3>
+                  <p>Finishing a goal gets one calm response. Everything else comes together in the evening recap.</p>
+                </li>
+                <li>
+                  <h3>Leave room for everyone</h3>
+                  <p>In Me, people who love a long list can show it every day, or turn the question off.</p>
+                </li>
+              </ol>
+            </div>
+            <div class="bay">
+              <div class="seg" role="group" aria-label="Prototype style">
+                <button type="button" id="skW" aria-pressed="false">Wireframe</button
+                ><button type="button" id="skF" aria-pressed="true">Final</button>
+              </div>
+              <div class="fr"><div class="dev" id="dev"></div></div>
+              <div class="ctl">
+                <button type="button" id="toNight">Skip to tonight</button><button type="button" id="again">Start over</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="sec" id="f-final">
+            <h2>Final screens</h2>
+            <div><p>Eight screens cover a full day, from the first question to the last one.</p></div>
+            <div class="gal full" id="finals"></div>
+          </section>
+
+          <section class="sec">
+            <h2>Checking my own work</h2>
+            <ul class="plain">
+              <li>
+                <b>Easy to read:</b> every text and background pair in the palette is above the 4.5 to 1 contrast that WCAG AA asks for
+              </li>
+              <li><b>Easy to tap:</b> every button in the prototype is at least 44 pixels tall</li>
+              <li><b>Not only color:</b> a finished goal gets a check mark as well as a new color</li>
+              <li><b>Easy to undo:</b> tapping a finished goal again brings it back</li>
+              <li>
+                <b>Calm by default:</b> the only animation is the breathing circle, and it stays still if someone’s phone is set to reduce
+                motion
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>The trade-offs</h2>
+            <div>
+              <p>
+                This version isn’t free. Moving the shop could mean fewer purchases, and friends could get fewer visits. The check-in also
+                adds a tap every morning.
+              </p>
+              <p>
+                There’s also a risk that “a little” becomes a habit, and people stop stretching on days they could do more. I think calmer
+                is worth trying, but I’d want proof before building it.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>How I’d test it</h2>
+            <div>
+              <p>
+                None of this has been tested yet. I’d start with five people who are new to Finch and five who use it now, trying both
+                versions. The goals below are ones I’d set before starting.
+              </p>
+            </div>
+            <ul class="plan full">
+              <li>
+                <h3>Finish one goal when you’re exhausted</h3>
+                <p><span>What I’d measure</span>Time and taps to finish</p>
+                <p><span>What good looks like</span>Faster than today’s version</p>
+              </li>
+              <li>
+                <h3>Find the shop</h3>
+                <p><span>What I’d measure</span>Whether people find it without help</p>
+                <p><span>What good looks like</span>At least 8 of 10</p>
+              </li>
+              <li>
+                <h3>Explain what you earned today</h3>
+                <p><span>What I’d measure</span>Whether people can say it in their own words</p>
+                <p><span>What good looks like</span>At least 8 of 10</p>
+              </li>
+              <li>
+                <h3>Tell me how that felt</h3>
+                <p><span>What I’d measure</span>What they say, and where they hesitate</p>
+                <p><span>What good looks like</span>Nobody says it felt like a chore</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>What I took away</h2>
+            <div>
+              <p>
+                The hardest part wasn’t adding something new. It was deciding what could wait. Most of what I changed is about when things
+                show up, not whether they exist.
+              </p>
+              <p>
+                Next, I’d test the energy question by itself. If people skip it or feel judged by it, the rest of the idea has to change.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>Sources</h2>
+            <ul class="plain">
+              <li>
+                <a href="https://research.chalmers.se/en/publication/552903" target="_blank" rel="noopener"
+                  >Living with a gamified self-care app through seasonal depression</a
+                >, Chalmers University of Technology, 2026
+              </li>
+              <li>
+                <a href="https://ixd.prattsi.org/2025/09/design-critique-finch-ios-app-2/" target="_blank" rel="noopener"
+                  >Design Critique: Finch (iOS App)</a
+                >, Pratt Institute IXD, 2025
+              </li>
+              <li>
+                <a href="https://ixd.prattsi.org/2026/02/design-critique-finch-self-care-pet-ios-app/" target="_blank" rel="noopener"
+                  >Design Critique: Finch – Self-Care Pet</a
+                >, Pratt Institute IXD, 2026
+              </li>
+              <li>
+                <a href="https://slate.com/technology/2026/09/finch-app-self-care-wellness-review.html" target="_blank" rel="noopener"
+                  >Finch app review</a
+                >, Slate, 2026
+              </li>
+              <li>
+                <a
+                  href="https://www.engadget.com/apps/this-self-care-virtual-pet-is-helping-me-get-my-act-together-160027169.html"
+                  target="_blank"
+                  rel="noopener"
+                  >This self-care virtual pet is helping me get my act together</a
+                >, Engadget, 2025
+              </li>
+              <li>
+                <a
+                  href="https://yourstory.com/2022/06/app-review-self-care-pet-finch-gamifies-mental-wellbeing"
+                  target="_blank"
+                  rel="noopener"
+                  >Finch’s gamification of self-care is a hit and a miss</a
+                >, YourStory, 2022
+              </li>
+              <li>
+                Finch Help Center:
+                <a href="https://help.finchcare.com/hc/en-us/articles/42149821015693-New-User-Guide" target="_blank" rel="noopener"
+                  >New User Guide</a
+                >
+                and
+                <a href="https://help.finchcare.com/hc/en-us/articles/37936144770701-Pause-Mode" target="_blank" rel="noopener"
+                  >Pause Mode</a
+                >
+              </li>
+              <li>
+                Other apps: <a href="https://habitica.fandom.com/wiki/Rest_in_the_Inn" target="_blank" rel="noopener">Habitica Wiki</a>,
+                <a href="https://daylio.net/" target="_blank" rel="noopener">Daylio</a>, and
+                <a href="https://apps.apple.com/story/id1638393948" target="_blank" rel="noopener">How We Feel on the App Store</a>
+              </li>
+            </ul>
+          </section>
+
+          <a class="next" href="#carwise"
+            ><b>Next: CarWise</b
+            ><svg viewBox="0 0 44 44" aria-hidden="true">
+              <path
+                d="M6 22H37M24 9L37 22L24 35"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></a>
+        </div>
+      </article>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="wrap" data-view="about" data-title="About Urwah Alpial">
+        <div class="in">
+          <div class="me">
+            <div class="moon">
+              <img src="images/urwah.webp" alt="Urwah Alpial" /><img class="c1" src="images/cloud-1.webp" alt="" /><img
+                class="c2"
+                src="images/cloud-2.webp"
+                alt=""
+              />
+            </div>
+            <div>
+              <h1 tabindex="-1">About me</h1>
+              <p class="lead">
+                My work spans user research, interface design, and visual communication. From education and nonprofit marketing to
+                healthcare software, I’ve worked on ways to communicate clearly and support the people using a product or service.
+              </p>
+              <p>
+                As research lead on CarWise, I explored how first-time buyers experience financing and dealership decisions. I’m an MBA in
+                Marketing student at the University of North Texas, and I’m building that connection between design and business.
+              </p>
+              <a class="btn" href="Urwah_Alpial_Resume.pdf" download="Urwah_Alpial_Resume.pdf">Download résumé</a>
+            </div>
+          </div>
+          <section class="sec">
+            <h2>Experience</h2>
+            <ul class="jobs">
+              <li>
+                <b>Thunderly Marketing</b><span>August 2026 to now</span
+                ><em>Creative Services, previously Brand Management Account Coordinator</em>
+                <p>Web, email, print, and video campaign content for national franchise brands</p>
+              </li>
+              <li>
+                <b>Little Leaders Montessori</b><span>August 2018 to August 2026</span><em>Head Creative Director</em>
+                <p>Social media, marketing campaigns, and promotional materials</p>
+              </li>
+              <li>
+                <b>Ambridge Hospitality</b><span>June to August 2026</span><em>Marketing Mentorship Program</em>
+                <p>Hospitality marketing, brand strategy, and customer engagement</p>
+              </li>
+              <li>
+                <b>Breaking Barriers Non-Profit</b><span>August 2020 to April 2025</span
+                ><em>Director of Creative Services &amp; Marketing</em>
+                <p>Website development, brand strategy, and social media</p>
+              </li>
+              <li>
+                <b>Practice EHR</b><span>June 2024 to February 2025</span><em>Assistant UX/UI Designer</em>
+                <p>Web and interface design</p>
+              </li>
+            </ul>
+          </section>
+          <section class="sec">
+            <h2>Education</h2>
+            <ul class="jobs">
+              <li><b>University of North Texas</b><span></span><em>MBA, Marketing Concentration</em></li>
+              <li>
+                <b>The University of Texas at Dallas</b><span></span
+                ><em
+                  >BA in Arts, Technology, and Emerging Communication<br />Certificate in Applied Experience Design and Research (UX/UI)</em
+                >
+              </li>
+            </ul>
+          </section>
+          <section class="sec">
+            <h2>What I work with</h2>
+            <ul class="tags">
+              <li>Figma</li>
+              <li>UX research</li>
+              <li>UI design</li>
+              <li>HTML</li>
+              <li>Java</li>
+              <li>WordPress</li>
+              <li>Adobe Creative Suite</li>
+              <li>Visual communication</li>
+              <li>Cross-functional collaboration</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ CONTACT ============ -->
+    <footer class="wrap" id="contact">
+      <div class="in">
+        <div>
+          <h2>Let’s talk</h2>
+          <a class="mail" id="mail" href="mailto:urwahalpial@gmail.com">urwahalpial@gmail.com</a>
+        </div>
+        <div class="acts">
+          <button class="btn fill" id="copy" type="button">Copy email</button
+          ><a class="btn" href="https://www.linkedin.com/in/urwah-alpial" target="_blank" rel="noopener">LinkedIn</a
+          ><a class="btn" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+        <p class="small">© 2026 Urwah Alpial</p>
+      </div>
+    </footer>
+    <dialog id="big" aria-label="Larger image">
+      <div><img id="bigImg" alt="" /></div>
+      <button class="btn" id="bigClose" type="button">Close</button>
+    </dialog>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
